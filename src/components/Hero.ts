@@ -15,10 +15,10 @@ export function Hero() {
       </span>
     </h2>
     <p class="text-gray-300/80 text-lg leading-relaxed max-w-xl mb-10">
-      I’m a fresher UI/UX and frontend developer passionate about designing clean, user-friendly
-      interfaces and building responsive web applications. I focus on layout design, color usage,
-      typography, and usability to create intuitive digital experiences. I enjoy translating ideas
-      and user needs into functional designs using modern web technologies.
+      I'm a final-year B.Tech CSE (AIML) student passionate about Artificial Intelligence and Software Development.
+      I enjoy building intelligent applications and solving real-world problems through technology.
+      I have hands-on experience with AI/ML, Generative AI, and web application development.
+      I'm always eager to learn, innovate, and turn ideas into practical solutions.
     </p>
     <!-- Buttons -->
     <div class="flex gap-5">
@@ -30,7 +30,7 @@ export function Hero() {
       </button>  
       
    <a
-  href="./Manogna_M_Resume.pdf"
+  href="./Manogna_resume.pdf"
   download
   target="_blank"
   class="border border-white/20 px-7 py-3 rounded-xl transition hover:bg-white/5 inline-block"
@@ -47,7 +47,7 @@ export function Hero() {
 
         <!-- GitHub -->
         <a
-          href="https://github.com/MuleManogna5"
+          href="https://github.com/Manogna-Mule"
           target="_blank"
           class="text-gray-400 hover:text-primary transition"
           aria-label="GitHub"

@@ -107,10 +107,10 @@ export function Contact() {
             <span class="w-3 h-3 mt-1 rounded-full bg-primary"></span>
             <div>
               <p class="font-semibold text-lg">
-                Currently available for freelance work
+                Open to Job & Internship Opportunities
               </p>
               <p class="text-sm text-gray-400 mt-1">
-                I usually respond within 24 hours. Looking forward to hearing from you!
+                Actively seeking opportunities in AI, Machine Learning, and Software Development. Open to connecting with recruiters, hiring managers, and industry professionals.
               </p>
             </div>
           </div>
@@ -150,7 +150,7 @@ export function Contact() {
             <input
               id="subject"
               type="text"
-              placeholder="Project inquiry"
+              placeholder="Subject"
               class="w-full mt-2 bg-black/40 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-primary"
             />
           </div>
@@ -160,7 +160,7 @@ export function Contact() {
             <textarea
               id="message"
               rows="5"
-              placeholder="Tell me about your project..."
+              placeholder="Details.."
               class="w-full mt-2 bg-black/40 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-primary resize-none"
             ></textarea>
           </div>

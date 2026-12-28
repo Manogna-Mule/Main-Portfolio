@@ -1,32 +1,33 @@
 export const projects = [
   {
     id: 1,
-    category: "Web Design & Development",
-    title: "E-Commerce Platform - Veloura Store",
+    category: "AI & MACHINE LEARNING",
+    title: "Research Paper Domain Classification (Paperscope AI)",
     description:
-      "Fashion Store called as <strong>Veloure Store</strong>. A dark-themed fashion e-commerce frontend showcasing multiple product categories.",
-    tech: ["HTML", "CSS", "Javascript"],
-    github: "https://mulemanogna5.github.io/fashion-store/",
+      "A research-based classification framework that combines TF-IDF features, citation graphs, and Graph Convolutional Networks (GCN) to classify research papers into six different domains.",
+    tech: ["Python","TF-IDF","GCN","SVM","Machine Learning","Citation Graphs", "Feature Fusion", "Deep Learning"],
+    github: "https://github.com/Manogna-Mule/PaperScope-AI",
     gradient: "from-emerald-500/20 to-teal-500/20",
   },
   {
     id: 2,
-    category: "UI/UX Design ",
-    title: "Memories-By-Friends",
+    category: "NLP / WEB DEVELOPMENT ",
+    title: "Textus Revelio",
     description:
-      "NLP fastapi sentiment-analysis named-entity-recognition pos-tagging python web-app ui-ux machine-learning.",
-    tech: ["HTML", "CSS", "JavaScript" , "Python"],
-    github: "https://teal-madeleine-b708a3.netlify.app/",
+      "An interactive NLP web application that analyzes text using Named Entity Recognition, Part-of-Speech Tagging, and Sentiment Analysis. It presents structured linguistic and emotional insights through a modern, user-friendly interface.",
+    tech: ["Python", "FastAPI", "spaCy", "NLTK", "VADER", "HTML", "CSS", "JavaScript"],
+    github: "https://manogna-mule.github.io/Textus-Revelio/",
     gradient: "from-indigo-500/20 to-blue-500/20",
   },
   {
     id: 3,
-    category: "UI Design",
-    title: "Portfolio Website",
+    category: "GENERATIVE AI",
+    status: "In Progress",
+    title: "SmartDoc AI",
     description:
-      "Personal portfolio showcasing projects with smooth navigation and clean UI.",
-    tech: ["HTML", "CSS" , "Tailwind", "JavaScript"],
-    github: "https://mulemanogna5.github.io/Main-Portfolio/",
+      "An ongoing AI-powered project focused on building an intelligent PDF question-answering system. It explores document text extraction, semantic embeddings, and Retrieval-Augmented Generation (RAG) to retrieve relevant information and generate context-aware responses.",
+    tech: ["Python", "Gemini API", "RAG", "Sentence Transformers", "FAISS"],
+    github: "",
     gradient: "from-pink-500/20 to-rose-500/20",
   },
   {
@@ -36,7 +37,7 @@ export const projects = [
     description:
       "A password generator that creates strong and secure passwords using user-selected criteria.",
     tech: ["HTML", "CSS", "JavaScript"],
-    github: "https://mulemanogna5.github.io/password-project/",
+    github: "https://manogna-mule.github.io/password-project/",
     gradient: "from-purple-500/20 to-fuchsia-500/20",
   },
   {
@@ -46,37 +47,17 @@ export const projects = [
     description:
       "Web-based sentiment analysis application built using HTML, CSS, and JavaScript with an interactive UI.",
     tech: ["HTML", "CSS", "JavaScript"],
-    github: "https://mulemanogna5.github.io/sentiment-analysis/",
+    github: "https://manogna-mule.github.io/sentiment-analysis/",
     gradient: "from-orange-500/20 to-amber-500/20",
   },
   {
     id: 6,
-    category: "UI/UX Design & NLP Application",
-    title: "Textus - Revelio",
+    category: "WEB APPLICATION",
+    title: "Veloure Store",
     description:
-      "NLP fastapi sentiment-analysis named-entity-recognition pos-tagging python web-app ui-ux machine-learning.",
+      "A responsive e-commerce fashion website designed to showcase clothing products with a clean layout and user-friendly browsing experience.",
     tech: ["HTML", "CSS", "JavaScript" , "Python"],
-    github: "https://github.com/MuleManogna5/Textus-Revelio",
+    github: "https://manogna-mule.github.io/fashion-store/",
     gradient:"from-emerald-500/20 to-teal-500/20",
-  },
-  {
-    id: 7,
-    category: "UI Design & Web Application",
-    title: "Mind Hue",
-    description:
-      "Web-based sentiment analysis application built using HTML, CSS, and JavaScript with an interactive UI.",
-    tech: ["HTML", "CSS", "JavaScript"],
-    github: "https://github.com/MuleManogna5/Mind-Hue",
-    gradient: "from-indigo-500/20 to-blue-500/20",
-  },
-  {
-    id: 8,
-    category: "UI Design & Database",
-    title: "College Management Application",
-    description:
-      " A college management system to handle student records, courses, and faculty information with a user-friendly interface",
-    tech: ["HTML", "CSS", "JavaScript" , "Python"],
-    github: "https://github.com/MuleManogna5/college-lab",
-    gradient: "from-pink-500/20 to-rose-500/20",
   },
 ];

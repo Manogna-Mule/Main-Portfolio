@@ -23,15 +23,9 @@ export function About() {
 
   <!-- Description -->
   <p class="text-gray-400 text-lg max-w-3xl mx-auto leading-relaxed mb-6">
-    I’m a UI/UX designer who works on designing user interfaces and user experiences
-    for web applications. My work focuses on layout structure, color usage, typography,
-    and usability to create clear and intuitive designs.
-  </p>
-
-  <!-- Optional Line -->
-  <p class="text-gray-400 text-lg max-w-3xl mx-auto leading-relaxed mb-16">
-    I convert requirements and ideas into structured, user-friendly, and functional
-    designs that align with both user needs and business goals.
+    I enjoy exploring emerging technologies, experimenting with new ideas, 
+    and developing applications that combine innovation with practical functionality. 
+    My focus is on continuous learning, problem-solving, and building technology-driven solutions
   </p>
 
   <!-- Skills -->
@@ -40,17 +34,26 @@ export function About() {
   </h3>
 
   <div class="flex flex-wrap justify-center gap-4">
-      ${skill("Figma")}
-      ${skill("UI Design")}
-      ${skill("UX Research")}
-      ${skill("Prototyping")}
-      ${skill("Design Systems")}
-      ${skill("Responsive Design")}
+      ${skill("Python")}
+      ${skill("C")}
+      ${skill("Machine Learning")}
+      ${skill("Deep Learning")}
+      ${skill("NLP")}
+      ${skill("GCN")}
+      ${skill("NER")}
+      ${skill("POS Tagging")}
+      ${skill("LLMs")}
+      ${skill("Prompt Engineering")}
+      ${skill("Embeddings")}
+      ${skill("OpenAI API")}
+      ${skill("Gemini API")}
       ${skill("HTML")}
       ${skill("CSS")}
-      ${skill("Tailwind CSS")}
       ${skill("JavaScript")}
-      ${skill("Python")}
+      ${skill("Flask")}
+      ${skill("FastAPI")}
+      ${skill("Git")}
+      ${skill("GitHub")}
       ${skill("MySQL")}
   </div>
 

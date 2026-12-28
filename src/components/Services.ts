@@ -52,27 +52,27 @@ export function Services() {
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
 
       ${serviceCard(
-        "UI/UX Designer",
-        "Web & Mobile App UI Design.<br>User-friendly layouts & flows<br>Wireframes → High-fidelity designs."
+        "AI & Machine Learning",
+        "Developing machine learning solutions for classification, prediction, and intelligent data analysis."
       )}
 
       ${serviceCard(
-        "UX Design",
-        "Plan basic user flows, wireframes, and structure to improve usability."
+        "Generative AI Development",
+        "Exploring LLMs, prompt engineering, embeddings, and RAG to build AI-powered applications."
       )}
 
       ${serviceCard(
-        "Frontend Developer",
-        "Responsive websites<br>Modern UI implementation<br>Fast & accessible interfaces"
+        "Web Application Development",
+        "Building functional web applications using React, Python, Flask, and FastAPI."
       )}
 
       ${serviceCard(
-        "Responsive Design",
-        "Design interfaces that adapt to different screen sizes and devices."
+        "Natural Language Processing",
+        "Working on text analysis, Named Entity Recognition, POS tagging, and language translation."
       )}
       ${serviceCard(
-          "Web Designer",
-         "Business & portfolio websites<br>Landing pages<br>Brand-focused design"
+          "Research & Innovation",
+         "Exploring AI techniques, experimenting with models, and developing technology-driven project solutions."
       )}   
     </div>
 

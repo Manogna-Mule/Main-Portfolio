@@ -15,9 +15,28 @@ export function ProjectCard(project: any) {
                bg-[radial-gradient(circle_at_top,rgba(255,47,125,0.15),transparent_60%)]">
       </div>
 
-      <span class="relative text-sm text-primary font-medium">
-        ${project.category}
-      </span>
+      <!-- Category and Project Status -->
+      <div class="relative flex items-center justify-between flex-wrap gap-2">
+
+        <span class="relative text-sm text-primary font-medium">
+          ${project.category}
+        </span>
+
+        ${project.status ? `
+          <span class="inline-flex items-center gap-2
+                       px-3 py-1 rounded-full text-xs font-semibold
+                       bg-yellow-500/10 text-yellow-400
+                       border border-yellow-500/30">
+
+            <span class="w-2 h-2 rounded-full
+                         bg-yellow-400 animate-pulse">
+            </span>
+
+            ${project.status}
+          </span>
+        ` : ""}
+
+      </div>
 
       <h3 class="relative text-2xl font-bold mt-3 mb-4">
         ${project.title}
